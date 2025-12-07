@@ -34,6 +34,71 @@ Understanding how robots learn from their physical interactions with the environ
 ### Grounding
 Connecting abstract language concepts to specific visual and motor experiences.
 
+## Architecture and Models
+
+### RT-2 (Robotics Transformer 2)
+- Vision-language foundation model for robotic manipulation
+- Training on web-scale data and robot datasets
+- Generalization to novel tasks and environments
+
+### RT-3 (Robotics Transformer 3)
+- Multimodal foundation models for physical agents
+- Integration of multiple sensory modalities
+- Hierarchical action spaces and planning
+
+### Other VLA Architectures
+- Decision Transformers for robot learning
+- Behavior cloning with language conditioning
+- Diffusion models for robotic action generation
+
+## Technical Implementation
+
+### Vision Processing
+- Feature extraction from RGB and depth images
+- Object detection and segmentation
+- Scene understanding and spatial reasoning
+
+### Language Understanding
+- Natural language processing for instruction parsing
+- Semantic grounding of commands
+- Context-aware language interpretation
+
+### Action Generation
+- Continuous vs. discrete action spaces
+- Trajectory planning from language commands
+- Motor control and execution
+
+## Data and Training
+
+### Datasets
+- Robot manipulation datasets
+- Vision-language datasets
+- Embodied AI datasets
+- Multi-robot and multi-task datasets
+
+### Training Techniques
+- Multimodal pretraining
+- Reinforcement learning from human feedback
+- Imitation learning with language supervision
+- Domain randomization and sim-to-real transfer
+
+## Integration with Robotics Frameworks
+
+### ROS2 Integration
+- Message passing for vision-language-action pipeline
+- Action servers for VLA-based control
+- Sensor integration and data preprocessing
+
+### Isaac ROS Integration
+- GPU-accelerated inference
+- CUDA optimization for real-time performance
+- Sensor processing pipelines
+
+### Control Systems
+- Low-level motor control interfaces
+- Trajectory execution and monitoring
+- Safety constraints and validation
+
 ## Practical Implementation
 
 In this module, you will learn to:
@@ -51,3 +116,44 @@ In this module, you will learn to:
 - Connecting VLA outputs to robot control commands
 - Implementing a complete vision-language-action pipeline
 - Evaluating robot performance with VLA control
+- Implementing safety checks and validation
+- Creating custom datasets for VLA training
+- Handling ambiguous language instructions
+
+## Evaluation and Performance
+
+### Metrics
+- Task success rate
+- Instruction following accuracy
+- Execution efficiency
+- Generalization to novel tasks
+
+### Challenges
+- Handling ambiguous instructions
+- Dealing with out-of-distribution inputs
+- Safety and reliability concerns
+- Computational efficiency
+
+## Applications and Use Cases
+
+### Industrial Robotics
+- Assembly and manufacturing tasks
+- Quality inspection and testing
+- Material handling and logistics
+
+### Service Robotics
+- Household assistance
+- Customer service and hospitality
+- Healthcare and elderly care
+
+### Research Applications
+- Open-world robot learning
+- Human-robot collaboration
+- Long-horizon task planning
+
+## Best Practices
+
+- Proper data collection and annotation
+- Safety-first deployment strategies
+- Continuous learning and adaptation
+- Evaluation in realistic environments

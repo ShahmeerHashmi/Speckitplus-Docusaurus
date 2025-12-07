@@ -31,6 +31,75 @@ Complete navigation stack optimized for deployment on NVIDIA hardware with advan
 ### Omniverse Integration
 Isaac's integration with NVIDIA Omniverse enables collaborative development and realistic simulation environments.
 
+## Installation and Setup
+
+### System Requirements
+- NVIDIA RTX GPU (RTX 3060 or higher recommended)
+- CUDA-compatible GPU with compute capability 6.0+
+- Ubuntu 20.04/22.04 LTS or Windows 10/11
+- Minimum 16GB RAM, 50GB free disk space
+
+### Installation Methods
+- Isaac ROS Docker containers
+- Isaac Sim standalone installation
+- Isaac ROS Dev Kit setup
+
+### Environment Configuration
+- CUDA and driver setup
+- Isaac ROS workspace initialization
+- Isaac Sim license and activation
+
+## Isaac Sim Deep Dive
+
+### Omniverse Framework
+- USD (Universal Scene Description) basics
+- Omniverse Kit and extension development
+- Multi-user collaboration features
+
+### Physics and Rendering
+- PhysX physics engine integration
+- RTX real-time ray tracing
+- Material and lighting systems
+
+### Robot Simulation
+- Robot asset import and setup
+- Joint and actuator simulation
+- Sensor simulation and calibration
+
+## Isaac ROS Packages
+
+### Perception Pipeline
+- Isaac ROS Image Pipelines
+- Isaac ROS Detection and Segmentation
+- Isaac ROS Stereo Dense Reconstruction
+
+### Navigation and Control
+- Isaac ROS Navigation 2 integration
+- Path planning with GPU acceleration
+- Obstacle avoidance and mapping
+
+### Sensor Processing
+- Isaac ROS Camera drivers
+- LiDAR processing acceleration
+- Sensor fusion techniques
+
+## AI Integration
+
+### NVIDIA AI Frameworks
+- Integration with RAPIDS for data processing
+- TensorRT optimization for inference
+- NVIDIA TAO toolkit for custom models
+
+### Robot Learning
+- Isaac Gym for reinforcement learning
+- Isaac Orbit for robot learning
+- Domain randomization techniques
+
+### Computer Vision
+- Object detection and tracking
+- Semantic segmentation
+- 3D perception and reconstruction
+
 ## Practical Implementation
 
 In this module, you will learn to:
@@ -48,3 +117,25 @@ In this module, you will learn to:
 - Using Isaac Navigation for path planning
 - Deploying a complete robot application
 - Optimizing performance on NVIDIA hardware
+- Creating custom Omniverse extensions
+- Implementing AI-based robot behaviors
+- Domain randomization for sim-to-real transfer
+
+## Performance Optimization
+
+### GPU Utilization
+- CUDA optimization techniques
+- Memory management and streaming
+- Multi-GPU setups
+
+### Simulation Optimization
+- Level of detail (LOD) systems
+- Efficient collision meshes
+- Physics simulation tuning
+
+## Best Practices
+
+- Efficient USD scene management
+- Proper resource handling and cleanup
+- Simulation to reality transfer strategies
+- Hardware-specific optimization

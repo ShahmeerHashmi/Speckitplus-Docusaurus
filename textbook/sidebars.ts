@@ -18,7 +18,10 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Introduction',
-      items: ['intro'],
+      items: [
+        'intro',
+        'intro/foundations'
+      ],
       link: {
         type: 'doc',
         id: 'intro',
@@ -27,7 +30,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'ROS2: Robot Operating System',
-      items: ['ros2/index'],
+      items: [
+        'ros2/index',
+        'ros2/installation-setup',
+        'ros2/core-components',
+        'ros2/communication-patterns'
+      ],
       link: {
         type: 'doc',
         id: 'ros2/index',
@@ -36,7 +44,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Gazebo: Simulation Environment',
-      items: ['gazebo/index'],
+      items: [
+        'gazebo/index',
+        'gazebo/installation-setup',
+        'gazebo/world-design',
+        'gazebo/robot-modeling'
+      ],
       link: {
         type: 'doc',
         id: 'gazebo/index',
@@ -45,7 +58,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Isaac: NVIDIA Robotics Platform',
-      items: ['isaac/index'],
+      items: [
+        'isaac/index',
+        'isaac/installation-setup',
+        'isaac/isaac-sim',
+        'isaac/isaac-ros'
+      ],
       link: {
         type: 'doc',
         id: 'isaac/index',
@@ -54,7 +72,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Humanoids: Design and Control',
-      items: ['humanoids/index'],
+      items: [
+        'humanoids/index',
+        'humanoids/design-principles',
+        'humanoids/kinematics-motion',
+        'humanoids/dynamics-control'
+      ],
       link: {
         type: 'doc',
         id: 'humanoids/index',
@@ -63,7 +86,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'VLA: Vision-Language-Action Models',
-      items: ['vla/index'],
+      items: [
+        'vla/index',
+        'vla/architecture-models',
+        'vla/technical-implementation',
+        'vla/data-training'
+      ],
       link: {
         type: 'doc',
         id: 'vla/index',
@@ -72,7 +100,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Capstone Project',
-      items: ['capstone/index'],
+      items: [
+        'capstone/index',
+        'capstone/system-architecture',
+        'capstone/design-considerations',
+        'capstone/project-ideas'
+      ],
       link: {
         type: 'doc',
         id: 'capstone/index',
@@ -81,7 +114,11 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Assessments',
-      items: ['assessments/index'],
+      items: [
+        'assessments/index',
+        'assessments/assessment-types',
+        'assessments/evaluation-criteria'
+      ],
       link: {
         type: 'doc',
         id: 'assessments/index',
@@ -90,7 +127,11 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Hardware Requirements',
-      items: ['hardware-requirements/index'],
+      items: [
+        'hardware-requirements/index',
+        'hardware-requirements/computing-platforms',
+        'hardware-requirements/actuator-technologies'
+      ],
       link: {
         type: 'doc',
         id: 'hardware-requirements/index',

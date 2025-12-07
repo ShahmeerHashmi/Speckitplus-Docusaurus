@@ -30,6 +30,54 @@ Services provide synchronous request/response communication between nodes, usefu
 ### Actions
 Actions are used for long-running tasks that require feedback and the ability to cancel operations.
 
+## Installation and Setup
+
+### System Requirements
+- Ubuntu 22.04 LTS (recommended) or Windows 10/11 with WSL2
+- Minimum 8GB RAM, 100GB free disk space
+- ROS2 Humble Hawksbill (LTS) or later
+
+### Installation Steps
+1. Set up locale and enable required repositories
+2. Add ROS2 GPG key and repository
+3. Install ROS2 packages using apt
+4. Source the ROS2 environment
+
+### Environment Configuration
+- Setting up ROS_DOMAIN_ID for multi-robot systems
+- Configuring RMW (ROS Middleware) implementations
+- Environment variables and workspace setup
+
+## Core Components
+
+### Packages
+ROS2 packages are the basic building blocks containing libraries, binaries, configuration files, and other resources.
+
+### Workspaces
+ROS2 workspaces are directories where you develop and build ROS2 packages.
+
+### Build Systems
+- colcon for building multiple packages
+- Different build types: ament_cmake, ament_python, cmake
+
+## Communication Patterns
+
+### Topics - Publisher/Subscriber
+- Creating publishers and subscribers
+- Message types and interfaces
+- Quality of Service (QoS) settings
+- Synchronization and message passing
+
+### Services - Client/Server
+- Service definitions and implementation
+- Request/response patterns
+- Error handling in services
+
+### Actions - Goal/Feedback/Result
+- Action definitions and implementation
+- Goal management and cancellation
+- Feedback mechanisms
+
 ## Practical Implementation
 
 In this module, you will learn to:
@@ -46,3 +94,29 @@ In this module, you will learn to:
 - Implementing a service server and client
 - Working with ROS2 actions
 - Using ROS2 launch files to manage complex systems
+- Parameter management and dynamic reconfiguration
+- Creating custom message and service definitions
+
+## Advanced Topics
+
+### Lifecycle Nodes
+- Managing node states (unconfigured, inactive, active, finalized)
+- State transitions and callbacks
+- Component-based architectures
+
+### Parameters
+- Parameter declaration and management
+- Parameter callbacks and validation
+- Parameter files and namespaces
+
+### Launch Files
+- XML and Python launch files
+- Conditional launches and arguments
+- Composable nodes and components
+
+## Best Practices
+
+- Package organization and naming conventions
+- Error handling and logging
+- Performance optimization
+- Security considerations and access control

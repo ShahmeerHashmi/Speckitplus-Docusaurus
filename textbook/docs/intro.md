@@ -31,3 +31,19 @@ By the end of this course, you will be able to:
 ## Getting Started
 
 Navigate through the modules using the sidebar to begin your journey into Physical AI and Humanoid Robotics.
+
+## Prerequisites
+
+Before starting this course, you should have:
+- Basic programming knowledge (Python preferred)
+- Understanding of linear algebra and calculus
+- Familiarity with Linux command line
+- Basic understanding of robotics concepts (optional but helpful)
+
+## Course Structure
+
+This textbook is organized into progressive modules that build upon each other:
+1. Foundational concepts and tools
+2. Simulation and development environments
+3. Advanced AI and control systems
+4. Integration and practical applications

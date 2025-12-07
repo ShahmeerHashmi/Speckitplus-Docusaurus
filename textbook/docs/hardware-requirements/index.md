@@ -44,6 +44,66 @@ This module outlines the hardware requirements for implementing Physical AI and 
 - Wiring and cable management systems
 - Protective enclosures and housings
 
+## Computing Platform Selection
+
+### NVIDIA Jetson Series
+- Jetson Nano: Entry-level AI computing
+- Jetson TX2: Balanced performance and power
+- Jetson AGX Orin: High-performance AI processing
+- Jetson Orin NX/Nano: Compact AI solutions
+
+### Alternative Platforms
+- Raspberry Pi: Low-cost educational platform
+- Intel NUC: High-performance x86 computing
+- Custom PC builds: Maximum flexibility and performance
+- Cloud-based computing: Off-board processing options
+
+### Performance Considerations
+- GPU compute capability for AI inference
+- Memory bandwidth and capacity
+- Thermal management and cooling
+- Power consumption and efficiency
+
+## Actuator Technologies
+
+### Servo Motors
+- Position, velocity, and torque control modes
+- Communication protocols (PWM, CAN, EtherCAT)
+- Gear ratios and backdrivability
+- Temperature and current monitoring
+
+### Series Elastic Actuators (SEA)
+- Compliance for safe human interaction
+- Force control capabilities
+- Energy efficiency in dynamic movements
+- Complex control requirements
+
+### Custom Actuator Design
+- Requirements analysis and specification
+- Motor and gearbox selection
+- Feedback sensor integration
+- Thermal and mechanical design
+
+## Sensor Integration
+
+### Vision Systems
+- RGB cameras for object recognition
+- Stereo cameras for depth perception
+- Thermal cameras for environment sensing
+- Event-based cameras for high-speed applications
+
+### Range and Distance Sensors
+- LiDAR: 2D and 3D scanning capabilities
+- Time-of-flight sensors for close-range detection
+- Ultrasonic sensors for obstacle detection
+- Structured light systems for precision measurement
+
+### Inertial and Force Sensing
+- IMU fusion for orientation estimation
+- Force/torque sensors for manipulation
+- Joint encoders for precise position feedback
+- Load cells for weight and pressure measurement
+
 ## System Integration
 
 ### Communication Protocols
@@ -98,6 +158,20 @@ This module outlines the hardware requirements for implementing Physical AI and 
 - Scalable architectures
 - Professional support and maintenance
 
+## Cost Analysis and Budgeting
+
+### Component Cost Factors
+- Unit price vs. volume discounts
+- Development and integration costs
+- Maintenance and replacement costs
+- Obsolescence and upgrade paths
+
+### Total Cost of Ownership
+- Initial procurement costs
+- Operational expenses
+- Training and support costs
+- Upgrade and expansion costs
+
 ## Hands-on Exercises
 
 - Component selection exercise for specific robot application
@@ -105,3 +179,13 @@ This module outlines the hardware requirements for implementing Physical AI and 
 - Power budget calculation for robot platform
 - Performance evaluation of different hardware configurations
 - Cost analysis and trade-off evaluation
+- Hardware-in-the-loop testing setup
+- Sensor fusion system implementation
+- Real-time performance optimization
+
+## Best Practices
+
+- Modular design for easy maintenance and upgrades
+- Redundancy planning for critical systems
+- Thermal management and cooling design
+- Electromagnetic compatibility considerations
